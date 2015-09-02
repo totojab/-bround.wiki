@@ -3,6 +3,34 @@ Our service
 
 Bround is about discovering music with your friends through a playlist exchange ! This new musical messenger allow you to send playlists of maximum 11 songs to your friends.
 
+As the wise man says : 
+>"Music is love and share".
+We used ionic to create this mobile app, that involves various computing languages.
+
+__HTML5__
+
+    <div> my div
+       <p> my paragraphe 
+       </p>
+    </div>
+       
+
+__CSS3__
+
+    .my-class{
+        color : black;
+    }
+    
+    p{
+      background-color:red;
+    }
+
+__JavaScript__
+
+    var addition = function(a,b){
+       return a+b ; 
+    };
+
 #Main Features
 
 ###Save your favorites songs 
