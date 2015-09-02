@@ -15,6 +15,6 @@ You can send messages to your friends to tell them if you enjoyed the playlist t
 
 Nom     |   message
 --------|----------
-Avi     |   Great list bro !
+Avi        |   Great list bro !
 Eude    |   47
 Mark    |   32
