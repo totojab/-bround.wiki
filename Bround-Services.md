@@ -10,10 +10,12 @@ We used ionic to create this mobile app, that involves various computing languag
 
 __HTML5__
 
-    <div> my div
+```html
+<div> my div
        <p> my paragraphe 
        </p>
-    </div>
+</div>
+```
        
 
 __CSS3__
@@ -28,9 +30,11 @@ __CSS3__
 
 __JavaScript__
 
-    var addition = function(a,b){
-       return a+b ; 
-    };
+```javascript
+var addition = function(a,b){
+   return a+b ; 
+};
+```
 
 #Main Features
 
