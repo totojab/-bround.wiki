@@ -1,7 +1,7 @@
 Our service
 ====================
 
-###Discover music with your friends through a playlist exchange
+WhaDiscover music with your friends through a playlist exchange
 
 ###Save your favorites songs 
 
