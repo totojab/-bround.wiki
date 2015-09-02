@@ -7,6 +7,7 @@ Bround is about discovering music with your friends through a playlist exchange 
 
 ###Save your favorites songs 
 You can remember in the _Favorites_ section the songs you enjoyed, and listen to them again afterwards.
+
 ![musique](https://cloud.githubusercontent.com/assets/6795299/9629426/244d22a4-517b-11e5-9362-5e514b47c079.png)
 
 ###Discuss and send feedback
