@@ -5,6 +5,7 @@ Bround is about discovering music with your friends through a playlist exchange 
 
 As the wise man says : 
 >"Music is love and share".
+
 We used ionic to create this mobile app, that involves various computing languages.
 
 __HTML5__
