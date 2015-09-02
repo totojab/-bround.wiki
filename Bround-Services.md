@@ -12,3 +12,9 @@ You can remember in the _Favorites_ section the songs you enjoyed, and listen to
 
 ###Discuss and send feedback
 You can send messages to your friends to tell them if you enjoyed the playlist they made for you.
+
+Nom     |   message
+--------|----------
+Avi     |   Great list bro !
+Eude    |   47
+Mark    |   32
